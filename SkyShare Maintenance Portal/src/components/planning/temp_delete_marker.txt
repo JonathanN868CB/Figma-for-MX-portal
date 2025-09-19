@@ -1,0 +1,1 @@
+This file marks the planning directory for cleanup - all planning components have been removed to restore original state.
